@@ -7,7 +7,7 @@ import java.util.Scanner;
 // - Primjer ulaza: Dobar dan svima
 //- Primjer izlaza: svima dan Dobar
 
-public class Zadatak2 {
+public class Zadatak1 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Unesite tekst: ");
